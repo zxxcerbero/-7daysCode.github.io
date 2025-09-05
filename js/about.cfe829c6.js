@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkmenu_deployed"]=self["webpackChunkmenu_deployed"]||[]).push([[594],{2604:function(e,n,u){u.r(n),u.d(n,{default:function(){return d}});var t=u(4344);const a={class:"about"};function r(e,n){return(0,t.uX)(),(0,t.CE)("div",a,[...n[0]||(n[0]=[(0,t.Lk)("h1",null,"This is an about page",-1)])])}var s=u(6314);const c={},o=(0,s.A)(c,[["render",r]]);var d=o}}]);
+//# sourceMappingURL=about.cfe829c6.js.map
